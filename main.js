@@ -1,5 +1,5 @@
 /**
- * Floss n Gloss Dental Clinic - Main UI Interactions
+ * Sai Dental Clinic - Main UI Interactions
  * Handles sticky navigation, mobile menu, testimonial carousel, and contact handlers.
  */
 

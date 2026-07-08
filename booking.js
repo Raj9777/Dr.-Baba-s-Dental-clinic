@@ -1,5 +1,5 @@
 /**
- * Floss n Gloss Dental Clinic - Booking & Scheduling Engine
+ * Sai Dental Clinic - Booking & Scheduling Engine
  * Handles appointment scheduling, localStorage database management, and UI wizard.
  */
 
@@ -89,20 +89,23 @@ class DentistScheduler {
     if (!dateString) return [];
     
     const dayOfWeek = new Date(dateString).getDay(); // 0 = Sunday, 1 = Monday, etc.
-    const isSunday = (dayOfWeek === 0);
     
     // Operating Hours
-    // Mon-Sat: 9:00 AM to 9:00 PM (1-hour slots, excluding lunch 1:00 PM - 2:00 PM)
-    // Sun: 10:00 AM to 1:00 PM (1-hour slots)
+    // Mon-Fri: 10:30 AM - 1:00 PM, 4:30 PM - 8:30 PM (slots)
+    // Sat: 10:30 AM - 1:30 PM, 4:30 PM - 8:00 PM (slots)
+    // Sun: Closed
     let slots = [];
-    if (isSunday) {
-      slots = ['10:00 AM', '11:00 AM', '12:00 PM'];
-    } else {
+    if (dayOfWeek === 0) { // Sunday
+      slots = [];
+    } else if (dayOfWeek === 6) { // Saturday
       slots = [
-        '09:00 AM', '10:00 AM', '11:00 AM', '12:00 PM',
-        // Lunch 1-2
-        '02:00 PM', '03:00 PM', '04:00 PM', '05:00 PM',
-        '06:00 PM', '07:00 PM', '08:00 PM'
+        '10:30 AM', '11:30 AM', '12:30 PM',
+        '04:30 PM', '05:30 PM', '06:30 PM', '07:30 PM'
+      ];
+    } else { // Mon-Fri
+      slots = [
+        '10:30 AM', '11:30 AM', '12:30 PM',
+        '04:30 PM', '05:30 PM', '06:30 PM', '07:30 PM'
       ];
     }
 
