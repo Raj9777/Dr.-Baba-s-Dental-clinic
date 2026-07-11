@@ -1,5 +1,5 @@
 ﻿/**
- * Nova Dental Care - Booking & Scheduling Engine
+ * Dr. Baba's Dental clinic - Booking & Scheduling Engine
  * Handles appointment scheduling, localStorage database management, and UI wizard.
  */
 
