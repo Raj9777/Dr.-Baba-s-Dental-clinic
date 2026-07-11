@@ -1,5 +1,5 @@
-/**
- * Sai Dental Clinic - Booking & Scheduling Engine
+﻿/**
+ * Nova Dental Care - Booking & Scheduling Engine
  * Handles appointment scheduling, localStorage database management, and UI wizard.
  */
 

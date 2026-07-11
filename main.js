@@ -1,5 +1,5 @@
-/**
- * Sai Dental Clinic - Main UI Interactions
+﻿/**
+ * Nova Dental Care - Main UI Interactions
  * Handles sticky navigation, mobile menu, testimonial carousel, and contact handlers.
  */
 
